@@ -3,6 +3,9 @@
 > 一个受 JEPA 启发的**研究整理方法包**：模板、schema、提示词和一个最小示例。
 > **这不是 JEPA 实现，也不是自动研究员，也不是社会模拟器。**
 
+> **阅读文章（中文）：** [看不完、接不上、信不过：JEPA 思维与房地产研究的自我递归](https://estate.orangewiki.cn/method/)
+> **适合谁：** 研究团队、智库、分析师、AI 研究助手。
+
 ![Three loops](docs/figures/three-loops.svg)
 
 ---
@@ -178,3 +181,7 @@ cp templates/problem-card.md templates/research-card.md templates/prediction-car
 The kit proposes three lenses (spotlight, blank, judgment), three loops (operation, learning, agenda), four layers (evidence, research, prediction, continuity), and four defenses (evidence, judgment, process, responsibility). The current version is human-in-the-loop; the goal is human-on-the-loop.
 
 License: MIT for code, CC BY 4.0 for docs/templates/article.
+
+---
+
+**如果这套方法对你有用：** 给仓库一个 star，开一个 issue，或者告诉我们缺什么。
