@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this method, please cite it as below."
+title: "JEPA Research Method"
+version: 0.1.0
+date-released: "2026-12-17"
+authors:
+  - name: "KOI Research Institute (锦鲤研究院)"
+repository-code: "https://github.com/kukuhu-kuhu/jepa-research-method"
+license: "MIT"
+abstract: >-
+  A method kit for continuous, self-correcting research inspired by JEPA:
+  templates, schemas, prompts, and a minimal example. It is not a JEPA
+  implementation, an autonomous researcher, or a social simulator.
+keywords:
+  - research methodology
+  - JEPA
+  - research memory
+  - judgment continuity
+  - evidence

@@ -1,0 +1,15 @@
+# 文档与模板授权 · Documentation & Template License
+
+除另有说明外，本仓库中的**文档、模板、schema、提示词、文章与图**
+采用 **CC BY 4.0（知识共享 署名 4.0 国际）** 授权。
+
+- 授权全文：https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans
+- 要求：转载/再分发时保留署名「锦鲤研究院（KOI Research Institute）」并注明本仓库地址。
+
+代码部分（`src/`）采用 **MIT** 授权，见 `LICENSE`。
+
+## 边界
+
+- 本仓库不包含真实数据库、原始文档、客户数据或 API key。
+- 示例数据是合成的，只用于演示结构。
+- 本方法不是 JEPA 实现，也不是自动研究员或社会模拟器。

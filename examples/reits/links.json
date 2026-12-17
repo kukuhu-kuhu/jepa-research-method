@@ -1,0 +1,10 @@
+[
+  {
+    "from": "prediction-001",
+    "to": "judgment-001",
+    "relation": "extend",
+    "reason": "新预测在旧判断基础上加入了“出租率 ≥ 90%、租金不下降”的条件，并给出可证伪的区间。",
+    "confidence": 0.65,
+    "evidence_ids": ["research-001"]
+  }
+]

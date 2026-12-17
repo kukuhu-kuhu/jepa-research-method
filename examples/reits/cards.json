@@ -1,0 +1,79 @@
+[
+  {
+    "id": "problem-001",
+    "type": "problem",
+    "title": "REIT X 下一季度分派率会如何？",
+    "question": "在出租率与租金稳定的前提下，REIT X 下一季度年化分派率会落在什么区间？",
+    "why_now": "2026Q3 季报刚披露，市场关注分派率是否可持续。",
+    "scope": "REIT X；2026Q4-2027Q1；年化分派率（市值口径）。",
+    "current_answers": ["卖方一致预期约 4.5%-5.0%（示例）。"],
+    "what_would_change_the_answer": ["出租率跌破 90%", "租金下调", "大额资本开支"],
+    "gaps": ["缺少前五大租户集中度"],
+    "related_cards": ["research-001", "prediction-001"],
+    "tags": ["REITs", "示例"],
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "research-001",
+    "type": "research",
+    "title": "REIT X 的 2026Q3 运营与财务",
+    "question": "REIT X 当前的出租率、租金与可供分配如何？",
+    "context": "REIT X，2 个资产，2026Q3；示例数据。",
+    "evidence": [
+      "2026Q3 出租率 92%（示例）",
+      "2026Q3 可供分配 1.2 亿元（示例）",
+      "2026Q3 市值 30 亿元（示例）"
+    ],
+    "concepts": ["出租率", "租金", "可供分配", "分派率"],
+    "mechanism": "出租率与租金稳定 → 可供分配稳定 → 分派率稳定。",
+    "analogies": ["同类型 REIT Y（示例）"],
+    "rival_explanations": ["租金下行", "租户集中度上升"],
+    "judgment": "下一季度分派率大概率维持。",
+    "gaps": ["缺少前五大租户集中度"],
+    "sources": ["示例数据，非真实基金"],
+    "tags": ["REITs", "示例"],
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "prediction-001",
+    "type": "prediction",
+    "title": "REIT X 下一季度分派率区间预测",
+    "claim": "在出租率不低于 90%、租金不下降的前提下，REIT X 下一季度年化分派率维持在 4.5%-5.0%。",
+    "conditions": ["出租率 ≥ 90%", "租金不下降"],
+    "mechanism": "出租率/租金稳定 → 可供分配稳定。",
+    "analogies": ["REIT Y（示例）"],
+    "rivals": ["租金下行", "资本开支上升"],
+    "confidence": 0.6,
+    "due_date": "2027-03-31",
+    "falsify_if": "下一季度年化分派率低于 4.5% 或高于 5.0%，且出租率与租金满足上述条件。",
+    "monitoring": ["出租率", "租金", "可供分配"],
+    "evidence_ids": ["research-001"],
+    "status": "pending",
+    "tags": ["REITs", "示例"],
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "judgment-001",
+    "type": "judgment",
+    "title": "REIT X 分派率维持稳定的判断",
+    "claim": "REIT X 下一季度分派率将维持稳定。",
+    "basis": "research-001：2026Q3 出租率 92%、可供分配 1.2 亿元（示例）。",
+    "due_date": "2027-03-31",
+    "falsify_if": "下一季度分派率明显偏离 4.5%-5.0%。",
+    "status": "pending",
+    "review": "",
+    "tags": ["REITs", "示例"],
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "gap-001",
+    "type": "gap",
+    "title": "缺少前五大租户集中度",
+    "gap": "无法判断租户集中风险。",
+    "why_it_matters": "租户集中度会影响出租率与租金的稳定性。",
+    "what_would_fill_it": "2026Q3 季报的前五大租户占比或招募书披露。",
+    "related_cards": ["research-001", "prediction-001"],
+    "tags": ["REITs", "示例"],
+    "updated_at": "2026-12-17"
+  }
+]
